@@ -26,4 +26,6 @@ Pinouts:
 
 (Arduino pins 0, 1, 2, 3, 4, 8, 9)
 
+It is highly recommended to use emergency stop switch with driver, because the driver operates at mains voltage.
+
 
