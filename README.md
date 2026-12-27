@@ -6,3 +6,15 @@ The read and write operations take 6 + 3.5 characters each which on 115200 baud 
 At driver's default 19200 baud the update rate is only 91hz. This is lower than almost all sim engines' FFB update rate and it should not be used. This is assuming the driver itself does not artificially limit our update rate.
 
 Arduino Uno R3 board is used, but any board with same chip can be used, the code does not use Arduino framework.
+
+Pinouts:
+PD0 RX
+PD1 TX
+PD2 Encoder A
+PD3 Encoder B
+PD4 Encoder Z
+PB0 PWM (use fixed 3khz pwm)
+PB1 DIR
+(Arduino pins 0, 1, 2, 3, 4, 8, 9)
+
+
