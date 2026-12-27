@@ -9,19 +9,19 @@ Arduino Uno R3 board is used, but any board with same chip can be used, the code
 
 Pinouts:
 
-PD0 RX
+- PD0 RX
 
-PD1 TX
+- PD1 TX
 
-PD2 Encoder A
+- PD2 Encoder A
 
-PD3 Encoder B
+- PD3 Encoder B
 
-PD4 Encoder Z
+- PD4 Encoder Z
 
-PB0 PWM (use fixed 3khz pwm)
+- PB0 PWM (use fixed 3khz pwm)
 
-PB1 DIR
+- PB1 DIR
 
 (Arduino pins 0, 1, 2, 3, 4, 8, 9)
 
